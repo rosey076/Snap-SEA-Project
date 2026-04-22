@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoundPassport | Travel the World Through Music</title>
+    <meta
+      name="description"
+      content="Discover songs from around the world by country, mood, and genre."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="scripts.js"></script>
+  </head>
+
+  <body>
+    <header class="hero">
+      <nav class="top-bar">
+        <div class="logo">🌍 SoundPassport</div>
+        <div class="top-tag">Global music discovery</div>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">Travel the world through music</p>
+        <h1>Discover songs by country, mood, and vibe.</h1>
+        <p class="hero-text">
+          Explore songs from different places and find
+          something new to listen to.
+        </p>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="controls-section">
+        <div class="search-wrapper">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by song title or artist..."
+          />
+        </div>
+
+        <div class="filters">
+          <select id="countryFilter">
+            <option value="All">All Countries</option>
+          </select>
+
+          <select id="moodFilter">
+            <option value="All">All Moods</option>
+          </select>
+
+          <select id="sortFilter">
+            <option value="default">Sort By</option>
+            <option value="title-asc">Title (A–Z)</option>
+            <option value="year-desc">Newest First</option>
+            <option value="year-asc">Oldest First</option>
+            <option value="country-asc">Country (A–Z)</option>
+          </select>
+
+          <button id="surpriseBtn" class="action-btn">Spin the Globe</button>
+          <button id="favoritesOnlyBtn" class="secondary-btn">Show Favorites</button>
+          <button id="resetBtn" class="secondary-btn">Reset</button>
+        </div>
+
+        <div class="results-row">
+          <p id="resultsCount">Showing 0 songs</p>
+          <p id="favoritesCount">Favorites: 0</p>
+        </div>
+      </section>
+
+      <section id="featuredSong" class="featured-song hidden"></section>
+
+      <section id="card-container" class="card-grid"></section>
+
+      <article class="card template-card" id="card-template">
+        <img src="" alt="" class="card-image" />
+        <div class="card-body">
+          <div class="card-top">
+            <span class="country-badge"></span>
+            <span class="genre-badge"></span>
+          </div>
+
+          <h2 class="song-title">Song Title</h2>
+          <p class="artist-name">Artist Name</p>
+
+          <div class="meta-grid">
+            <p><strong>Country:</strong> <span class="song-country"></span></p>
+            <p><strong>Genre:</strong> <span class="song-genre"></span></p>
+            <p><strong>Mood:</strong> <span class="song-mood"></span></p>
+            <p><strong>Year:</strong> <span class="song-year"></span></p>
+            <p><strong>Language:</strong> <span class="song-language"></span></p>
+            <p><strong>Duration:</strong> <span class="song-duration"></span></p>
+          </div>
+
+          <div class="card-actions">
+            <a class="listen-link" target="_blank" rel="noopener noreferrer">Listen</a>
+            <button class="favorite-btn">♡</button>
+          </div>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
